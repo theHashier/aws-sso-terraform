@@ -1,0 +1,7 @@
+account_id           = "<YOUR_AWS_ACCOUNT_ID>"
+eugen_user_email     = "<YOUR_EMAIL>"
+employer_user_email  = "<EMPLOYER_EMAIL>"
+test_user_email      = "<TEST_USER_EMAIL>"
+login_bucket_name    = "<S3_BUCKET_NAME>"
+sso_start_url        = "<SSO_START_URL>"
+aws_region           = "eu-central-1"
